@@ -1,4 +1,4 @@
-# MemoryGame
+# Memory Game
 A memory game is a game that requires players to match similar cards. This game is designed to test a player's memory and concentration skills. The game is typically played by flipping over cards to reveal their hidden images and then trying to find matching pairs.
 # Project goal
 A memory game website aims to provide an entertaining and engaging experience for users while also challenging their memory and concentration skills. Memory games are a popular type of game that people of all ages can enjoy, and they are often used as a fun way to improve cognitive function and memory retention. 
