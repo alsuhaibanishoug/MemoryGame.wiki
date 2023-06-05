@@ -4,7 +4,8 @@ User interaction is reflecting the real user experience after one interaction wi
 ## Flow Chart
 A flow chart can be used to illustrate the steps of a memory game, making it easier for users to navigate and achieve their desired outcomes.
 #
-<img width="1200" height="1200" alt="flowchart" src="https://github.com/alsuhaibanishoug/MemoryGame/assets/66320656/378f9685-fc19-41bc-8ebc-49c78523aeda">
+
+![Blank diagram (7)](https://github.com/alsuhaibanishoug/MemoryGame/assets/66320656/d3b72447-c214-4ee4-ae07-a7569eea25b8)
 
 # User Interface 
 User interface is the point at which human users interact with a computer, website or application.
