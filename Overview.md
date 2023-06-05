@@ -6,6 +6,8 @@ The website may also have additional features such as counting the best score le
 
 ![memory_card](https://github.com/alsuhaibanishoug/MemoryGame/assets/66320656/5c833c48-f054-43f6-80a3-7abdc70d1252)
 
+# Technologies
+In this game, the front-end design is created using HTML, CSS, and JavaScript the game will be recreated in the JavaScript library React, while the back end is designed using Node.js and MongoDB.
 
 # Features
 1. Create an account
