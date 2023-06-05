@@ -10,8 +10,8 @@ The website may also have additional features such as counting the best score le
 In this game, the front-end design is created using HTML, CSS, and JavaScript the game will be recreated in the JavaScript library React, while the back end is designed using Node.js and MongoDB.
 
 # Features
-1. Create an account
-2. Themes: icons🚗, number🔢 
-3. Preview: show, not show
-4. Grid size
-5. Count the highest score
+*  Create an account
+* Themes: icons🚗, number🔢 
+* Preview: show, not show
+* Grid size
+* Count the highest score
