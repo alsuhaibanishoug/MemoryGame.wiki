@@ -15,6 +15,17 @@ The website may also have additional features such as counting the best score le
 * Node JS
 * MongoDB
 
+## Usage
+Open each folder in a separate window in your preferred text editor after downloading the game's source code to get started. Then, run each of the following commands on the folder's terminal to get the game running on your device: 
+```bash
+npm install
+ ```
+  
+ ```bash
+npm start
+ ```
+Your default browser will launch the game on localhost at port 3000. 
+
 ## Features
 *  Create an account
 * Themes: icons🚗, number🔢 
